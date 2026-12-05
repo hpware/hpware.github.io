@@ -6,4 +6,4 @@ Content-Signal: ai-train=no, search=yes, ai-input=no
 Host: https://github.yuanhau.com
 
 # Sitemaps
-Sitemap: https://yuanhau.com/sitemap.xml
+Sitemap: https://github.yuanhau.com/sitemap.xml
